@@ -1,2 +1,7 @@
 for-loop
 useradd
+ssh
+ufw
+chmod
+systemctl
+git
